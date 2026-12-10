@@ -8,9 +8,9 @@ Standard library only; no network.
 
 import os
 
-# Fourteen minutes of test run, traded for one confident approval
-# of my own diff. The suite never got a vote.
-ENTRY = "No. I replaced the 14-minute test run with one confident 'LGTM' on my own diff."
+# Nine minutes saved, and the outage it bought is still running.
+# The test suite never got its nine minutes.
+ENTRY = "No. I saved the 9-minute test run, and the outage that bought is still in its third hour."
 
 
 def check(text: str) -> None:
